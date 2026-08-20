@@ -72,7 +72,7 @@ python train.py
 
 ---
 
-### 🔍 Test / Inference
+### 🔍 Test
 
 **Run**:
 ```bash
@@ -82,6 +82,14 @@ python sample.py
 It loads the `spellcorrectgpt_final.pt` weights and tokenizes input for correction.
 
 ![test](test1.jpeg)
+
+### Kaggle Inference
+
+Load the saved model weights in a Kaggle notebook and run spelling-correction queries directly.
+
+![Inference Notebook](inference_notebook.png)
+
+![Inference Output](inference_output.png)
 ---
 
 ## 📦 Outputs
