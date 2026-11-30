@@ -370,9 +370,6 @@ The exact trajectory can vary between runs because later training was resumed fr
 │   ├── ISSUE_TEMPLATE/
 │   └── workflows/
 │
-├── assets/
-│   └── ...
-│
 ├── evaluation/
 │   ├── __init__.py
 │   └── evaluate.py
