@@ -7,6 +7,8 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-model-ee4c2c.svg)](https://pytorch.org/)
 [![Kaggle Model](https://img.shields.io/badge/Kaggle-SpellCorrectGPT-20BEFF.svg)](https://www.kaggle.com/models/namanchanana/spellcorrectgpt)
+[![DOI](https://img.shields.io/badge/DOI-10.34740%2Fkaggle%2Fm%2F796803-blue.svg)](https://doi.org/10.34740/kaggle/m/796803)
+
 
 SpellCorrectGPT is an experimental text-correction model built on
 [Andrej Karpathy's minGPT](https://github.com/karpathy/minGPT).
@@ -480,16 +482,13 @@ Additional attribution information is available in [NOTICE.md](NOTICE.md).
 
 ## Citation
 
-If you use SpellCorrectGPT in a project, please cite this repository.
+SpellCorrectGPT has a persistent DOI registered through Kaggle/DataCite:
 
-Citation metadata is available in:
+**DOI:** [10.34740/kaggle/m/796803](https://doi.org/10.34740/kaggle/m/796803)
 
-```text
-CITATION.cff
-```
+If you use SpellCorrectGPT in research, experiments, or another project, please cite the model using the citation provided by Kaggle or the metadata in [`CITATION.cff`](CITATION.cff).
 
-GitHub can automatically generate citation formats from this file.
-
+GitHub can also generate citation formats directly from the repository's `CITATION.cff`.
 ---
 
 ## License
