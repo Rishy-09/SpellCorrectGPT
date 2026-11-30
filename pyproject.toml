@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "A 12M-parameter minGPT model for automatic spelling correction."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
 authors = [
     { name = "Naman Chanana" }
 ]
@@ -38,7 +38,12 @@ Dataset = "https://www.kaggle.com/datasets/samarthagarwal23/spelling-mistake-dat
 Model = "https://www.kaggle.com/models/namanchanana/spellcorrectgpt"
 
 [tool.setuptools.packages.find]
-include = ["spellcorrectgpt*", "mingpt*"]
+include = [
+    "spellcorrectgpt*",
+    "mingpt*",
+    "training*",
+    "evaluation*"
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
