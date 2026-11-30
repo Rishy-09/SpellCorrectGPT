@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spellcorrectgpt"
+version = "1.0.0"
+description = "A 12M-parameter minGPT model for automatic spelling correction."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Naman Chanana" }
+]
+keywords = [
+    "nlp",
+    "pytorch",
+    "transformer",
+    "gpt",
+    "spelling-correction",
+    "mingpt"
+]
+
+dependencies = [
+    "torch",
+    "pandas",
+    "numpy",
+    "regex",
+    "requests",
+    "tqdm",
+    "jiwer",
+    "nltk"
+]
+
+[project.urls]
+Repository = "https://github.com/Rishy-09/minGPT-custom"
+Dataset = "https://www.kaggle.com/datasets/samarthagarwal23/spelling-mistake-data-1mn"
+Model = "https://www.kaggle.com/models/namanchanana/spellcorrectgpt"
+
+[tool.setuptools.packages.find]
+include = ["spellcorrectgpt*", "mingpt*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

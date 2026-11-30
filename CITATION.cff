@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use SpellCorrectGPT, please cite this repository."
+title: "SpellCorrectGPT"
+type: software
+authors:
+  - family-names: "Chanana"
+    given-names: "Naman"
+repository-code: "https://github.com/Rishy-09/minGPT-custom"
+url: "https://github.com/Rishy-09/minGPT-custom"
+license: MIT
+version: 1.0.0
+date-released: 2026-11-30
+keywords:
+  - spelling correction
+  - NLP
+  - GPT
+  - transformer
+  - PyTorch
+  - minGPT

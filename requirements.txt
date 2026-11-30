@@ -1,0 +1,9 @@
+torch
+pandas
+numpy
+regex
+requests
+tqdm
+jiwer
+nltk
+pytest
