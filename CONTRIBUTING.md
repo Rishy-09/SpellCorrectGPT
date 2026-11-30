@@ -18,7 +18,7 @@ Contributions are welcome, including bug fixes, documentation improvements, repr
 Clone the repository:
 
 ```bash
-git clone https://github.com/Rishy-09/minGPT-custom.git
+git clone https://github.com/Rishy-09/SpellCorrectGPT.git
 cd minGPT-custom
 ```
 

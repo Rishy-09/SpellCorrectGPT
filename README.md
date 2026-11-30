@@ -2,7 +2,7 @@
 
 > A compact 12.34M-parameter decoder-only GPT trained for automatic spelling correction.
 
-[![CI](https://github.com/Rishy-09/minGPT-custom/actions/workflows/ci.yml/badge.svg)](https://github.com/Rishy-09/minGPT-custom/actions/workflows/ci.yml)
+[![CI](https://github.com/Rishy-09/SpellCorrectGPT/actions/workflows/ci.yml/badge.svg)](https://github.com/Rishy-09/SpellCorrectGPT/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-model-ee4c2c.svg)](https://pytorch.org/)
@@ -174,7 +174,7 @@ The dataset itself is **not redistributed in this repository**.
 Clone the repository:
 
 ```bash
-git clone https://github.com/Rishy-09/minGPT-custom.git
+git clone https://github.com/Rishy-09/SpellCorrectGPT.git
 cd minGPT-custom
 ```
 

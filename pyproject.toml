@@ -33,7 +33,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/Rishy-09/minGPT-custom"
+Repository = "https://github.com/Rishy-09/SpellCorrectGPT"
 Dataset = "https://www.kaggle.com/datasets/samarthagarwal23/spelling-mistake-data-1mn"
 Model = "https://www.kaggle.com/models/namanchanana/spellcorrectgpt"
 
